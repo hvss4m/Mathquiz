@@ -1,0 +1,21 @@
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">MathQuiz</string>
+
+    <!-- Textes des boutons d'opération -->
+    <string name="btn_addition">+</string>
+    <string name="btn_soustraction">-</string>
+    <string name="btn_multiplication">×</string>
+
+    <!-- Bouton de génération -->
+    <string name="btn_generer">Générer</string>
+
+    <!-- Labels et textes d'affichage -->
+    <string name="titre_principal">Quiz de Mathématiques</string>
+    <string name="label_resultat">Résultat :</string>
+    <string name="texte_initial">?</string>
+    <string name="instruction">Choisissez une opération :</string>
+
+    <!-- Messages -->
+    <string name="msg_bienvenue">Cliquez sur Générer pour commencer !</string>
+</resources>

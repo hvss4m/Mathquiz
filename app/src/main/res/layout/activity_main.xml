@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_medium"
+        android:gravity="center">
+
+        <!-- Titre de l'application -->
+        <TextView
+            android:id="@+id/tvTitre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titre_principal"
+            android:textSize="@dimen/text_titre"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:layout_marginBottom="@dimen/margin_large" />
+
+        <!-- Carte pour l'affichage des nombres -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_large"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardElevation="@dimen/elevation_card"
+            android:backgroundTint="@color/card_background">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="@dimen/padding_large"
+                android:gravity="center">
+
+                <!-- Premier nombre -->
+                <TextView
+                    android:id="@+id/tvNombre1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/texte_initial"
+                    android:textSize="@dimen/text_nombre"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+
+                <!-- Symbole de l'opération -->
+                <TextView
+                    android:id="@+id/tvOperateur"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/texte_initial"
+                    android:textSize="@dimen/text_nombre"
+                    android:textColor="@color/accent"
+                    android:textStyle="bold"
+                    android:layout_marginHorizontal="@dimen/margin_medium" />
+
+                <!-- Deuxième nombre -->
+                <TextView
+                    android:id="@+id/tvNombre2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/texte_initial"
+                    android:textSize="@dimen/text_nombre"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Instruction -->
+        <TextView
+            android:id="@+id/tvInstruction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/instruction"
+            android:textSize="@dimen/text_instruction"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="@dimen/margin_medium" />
+
+        <!-- Boutons d'opération -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="@dimen/margin_large">
+
+            <!-- Bouton Addition -->
+            <Button
+                android:id="@+id/btnAddition"
+                android:layout_width="@dimen/btn_operation_size"
+                android:layout_height="@dimen/btn_operation_size"
+                android:text="@string/btn_addition"
+                android:textSize="@dimen/text_bouton"
+                android:textStyle="bold"
+                android:backgroundTint="@color/btn_addition"
+                android:textColor="@color/text_white"
+                android:layout_margin="@dimen/margin_small" />
+
+            <!-- Bouton Soustraction -->
+            <Button
+                android:id="@+id/btnSoustraction"
+                android:layout_width="@dimen/btn_operation_size"
+                android:layout_height="@dimen/btn_operation_size"
+                android:text="@string/btn_soustraction"
+                android:textSize="@dimen/text_bouton"
+                android:textStyle="bold"
+                android:backgroundTint="@color/btn_soustraction"
+                android:textColor="@color/text_white"
+                android:layout_margin="@dimen/margin_small" />
+
+            <!-- Bouton Multiplication -->
+            <Button
+                android:id="@+id/btnMultiplication"
+                android:layout_width="@dimen/btn_operation_size"
+                android:layout_height="@dimen/btn_operation_size"
+                android:text="@string/btn_multiplication"
+                android:textSize="@dimen/text_bouton"
+                android:textStyle="bold"
+                android:backgroundTint="@color/btn_multiplication"
+                android:textColor="@color/text_white"
+                android:layout_margin="@dimen/margin_small" />
+
+        </LinearLayout>
+
+        <!-- Carte pour le résultat -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_large"
+            app:cardCornerRadius="@dimen/corner_radius"
+            app:cardElevation="@dimen/elevation_card"
+            android:backgroundTint="@color/resultat_background">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/padding_large"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_resultat"
+                    android:textSize="@dimen/text_instruction"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="@dimen/margin_small" />
+
+                <!-- Affichage du résultat -->
+                <TextView
+                    android:id="@+id/tvResultat"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/texte_initial"
+                    android:textSize="@dimen/text_resultat"
+                    android:textColor="@color/resultat_text"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Bouton Générer -->
+        <Button
+            android:id="@+id/btnGenerer"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_height"
+            android:text="@string/btn_generer"
+            android:textSize="@dimen/text_bouton"
+            android:textStyle="bold"
+            android:backgroundTint="@color/btn_generer"
+            android:textColor="@color/text_white"
+            android:layout_marginTop="@dimen/margin_medium" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,30 @@
+<resources>
+    <!-- Marges et espacements -->
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_xlarge">32dp</dimen>
+
+    <!-- Padding -->
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+
+    <!-- Tailles de texte -->
+    <dimen name="text_titre">28sp</dimen>
+    <dimen name="text_nombre">48sp</dimen>
+    <dimen name="text_resultat">36sp</dimen>
+    <dimen name="text_bouton">20sp</dimen>
+    <dimen name="text_instruction">16sp</dimen>
+
+    <!-- Dimensions des boutons -->
+    <dimen name="btn_height">60dp</dimen>
+    <dimen name="btn_operation_size">80dp</dimen>
+
+    <!-- Coins arrondis -->
+    <dimen name="corner_radius">12dp</dimen>
+    <dimen name="corner_radius_small">8dp</dimen>
+
+    <!-- Élévation -->
+    <dimen name="elevation_card">4dp</dimen>
+</resources>
